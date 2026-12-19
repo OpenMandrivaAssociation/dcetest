@@ -16,7 +16,7 @@
 Summary: 	The @stake MSRPC dumper
 Name:		dcetest
 Version:	2.0
-Release:	9
+Release:	10
 License:	GPL
 Group:		Networking/Other
 URL:		https://www.atstake.com/research/tools/info_gathering/
@@ -39,7 +39,7 @@ rpcinfo -p against Windows.)
 %prep
 
 %setup -q -n %{name}
-%patch0 -p0 -b .optflags
+%patch 0 -p0 -b .optflags
 
 %build
 
